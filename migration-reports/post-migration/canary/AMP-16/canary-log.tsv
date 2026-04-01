@@ -1,0 +1,5 @@
+checkpoint	utc_timestamp	health_status	health_duration_s	snapshot_status	snapshot_duration_s	snapshot_file
+0	2026-04-01T18:36:18Z	0	6	0	4	migration-reports/post-migration/canary/AMP-16/canary-0-2026-04-01T18-36-18Z.ppm
+1	2026-04-01T18:41:28Z	0	5	0	4	migration-reports/post-migration/canary/AMP-16/canary-1-2026-04-01T18-41-28Z.ppm
+2	2026-04-01T18:46:37Z	0	5	0	3	migration-reports/post-migration/canary/AMP-16/canary-2-2026-04-01T18-46-37Z.ppm
+3	2026-04-01T18:51:45Z	0	5	0	4	migration-reports/post-migration/canary/AMP-16/canary-3-2026-04-01T18-51-45Z.ppm

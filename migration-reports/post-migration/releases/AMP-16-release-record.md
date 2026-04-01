@@ -62,7 +62,20 @@ Artifacts:
 
 ## Canary / Production
 
-- `/land-and-deploy`: pending
-- Deployment window confirmation from Engineering Manager: pending
-- `/canary` 15-minute production monitoring loop: pending deploy completion
-- Canary screenshots and go/no-go summary will be appended after deploy
+- `/land-and-deploy`: completed on local migration branch `migration/javafx`
+  - landing mode: fast-forward merge from `master` (`7968c17a9`) to release head (`75b5faf05`)
+  - post-land verification: `./gradlew --no-daemon clean test build` (PASS)
+- Deployment window confirmation: received from Engineering Manager on 2026-04-01
+- `/canary` monitoring loop: PASS
+  - window: 2026-04-01T18:36:18Z to 2026-04-01T18:51:45Z (15m 27s)
+  - checkpoints: 4
+  - failed checkpoints: 0
+  - health probes: 4/4 pass (`HexDocModelTest`, `HexLoadExecutorTest`, `HexControllerFxIntegrationTest`)
+  - snapshot probes: 4/4 pass (`HexGridCanvasSnapshotTest`)
+  - evidence:
+    - `migration-reports/post-migration/canary/AMP-16/canary-summary.md`
+    - `migration-reports/post-migration/canary/AMP-16/canary-log.tsv`
+    - `migration-reports/post-migration/canary/AMP-16/canary-0-2026-04-01T18-36-18Z.ppm`
+    - `migration-reports/post-migration/canary/AMP-16/canary-1-2026-04-01T18-41-28Z.ppm`
+    - `migration-reports/post-migration/canary/AMP-16/canary-2-2026-04-01T18-46-37Z.ppm`
+    - `migration-reports/post-migration/canary/AMP-16/canary-3-2026-04-01T18-51-45Z.ppm`
